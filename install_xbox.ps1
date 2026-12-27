@@ -42,6 +42,9 @@ $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $installer = Join-Path $scriptDir 'bs1_rus_installer.exe'
 if (-not (Test-Path -LiteralPath $installer)) {
     Write-Host "Не найден bs1_rus_installer.exe рядом со скриптом: $scriptDir" -ForegroundColor Red
+    Write-Host 'Скачайте оригинальный архив локализации (BioShock_Remastered_Legacy_Rus_v1.2.zip) из релиза автора:'
+    Write-Host '  https://github.com/otirick/BioShock_Remastered_Legacy_Rus/releases/latest'
+    Write-Host 'Распакуйте его и положите install_xbox.cmd и install_xbox.ps1 рядом с bs1_rus_installer.exe.'
     exit 1
 }
 
